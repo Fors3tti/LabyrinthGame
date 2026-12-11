@@ -2394,6 +2394,7 @@ GameObject:
   m_Component:
   - component: {fileID: 302647609}
   - component: {fileID: 302647610}
+  - component: {fileID: 302647611}
   m_Layer: 5
   m_Name: Credits
   m_TagString: Untagged
@@ -2451,6 +2452,20 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &302647611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 302647608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86e17c1b54f6c3147aaf5c6cd1298270, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rectT: {fileID: 302647609}
+  scrollSpeed: 200
 --- !u!1 &470607104
 GameObject:
   m_ObjectHideFlags: 0
