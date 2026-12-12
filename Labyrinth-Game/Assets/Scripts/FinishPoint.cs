@@ -8,7 +8,7 @@ public class FinishPoint : MonoBehaviour
 
         if (player != null)
         {
-            Debug.Log("You Complete the Level!");
+            GameManager.instance.LoadTheEndScene();
         }
     }
 }

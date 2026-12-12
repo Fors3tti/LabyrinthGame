@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -29,4 +30,6 @@ public class GameManager : MonoBehaviour
         GameObject newPlayer = Instantiate(playerPrefab, respawnPoint.position, Quaternion.identity);
         player = newPlayer.GetComponent<PlayerMovement>();
     }
+
+    public void LoadTheEndScene() => SceneManager.LoadScene("TheEnd");
 }
