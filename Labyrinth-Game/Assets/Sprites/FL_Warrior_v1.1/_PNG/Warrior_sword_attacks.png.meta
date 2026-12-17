@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: cfff8bc07a364414e813e1bfe29b3e95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 216601294614115875
+    second: Warrior_sword_attacks_0
+  - first:
+      213: -8505227966938864188
+    second: Warrior_sword_attacks_1
+  - first:
+      213: 5713370077594637523
+    second: Warrior_sword_attacks_2
+  - first:
+      213: 7019736295738655560
+    second: Warrior_sword_attacks_3
+  - first:
+      213: 7531112873812074259
+    second: Warrior_sword_attacks_4
+  - first:
+      213: 8582272468462517821
+    second: Warrior_sword_attacks_5
+  - first:
+      213: 3142664167123948593
+    second: Warrior_sword_attacks_6
+  - first:
+      213: -8834620037917272185
+    second: Warrior_sword_attacks_7
+  - first:
+      213: -126314201491910669
+    second: Warrior_sword_attacks_8
+  - first:
+      213: -4026322758494303716
+    second: Warrior_sword_attacks_9
+  - first:
+      213: -7592586201963619909
+    second: Warrior_sword_attacks_10
+  - first:
+      213: 7147170271813172605
+    second: Warrior_sword_attacks_11
+  - first:
+      213: -3940035749523755523
+    second: Warrior_sword_attacks_12
+  - first:
+      213: 7749076202737506582
+    second: Warrior_sword_attacks_13
+  - first:
+      213: 8695689927013884870
+    second: Warrior_sword_attacks_14
+  - first:
+      213: -1976389505982935679
+    second: Warrior_sword_attacks_15
+  - first:
+      213: -3558722838791204584
+    second: Warrior_sword_attacks_16
+  - first:
+      213: 95351323290072999
+    second: Warrior_sword_attacks_17
+  - first:
+      213: 3507959989509759632
+    second: Warrior_sword_attacks_18
+  - first:
+      213: 5950805678866577866
+    second: Warrior_sword_attacks_19
+  - first:
+      213: -1996082386232236420
+    second: Warrior_sword_attacks_20
+  - first:
+      213: -4113032038085916912
+    second: Warrior_sword_attacks_21
+  - first:
+      213: -1651180226802020833
+    second: Warrior_sword_attacks_22
+  - first:
+      213: -3842295162502031253
+    second: Warrior_sword_attacks_23
+  - first:
+      213: 3193323826414444532
+    second: Warrior_sword_attacks_24
+  - first:
+      213: 6433226636416875818
+    second: Warrior_sword_attacks_25
+  - first:
+      213: 2386245910539425986
+    second: Warrior_sword_attacks_26
+  - first:
+      213: -1834906737410765257
+    second: Warrior_sword_attacks_27
+  - first:
+      213: 2901525560156005485
+    second: Warrior_sword_attacks_28
+  - first:
+      213: -4956271447318068417
+    second: Warrior_sword_attacks_29
+  - first:
+      213: 7285479304817783100
+    second: Warrior_sword_attacks_30
+  - first:
+      213: 8135729688665815979
+    second: Warrior_sword_attacks_31
+  - first:
+      213: -3864280007321012984
+    second: Warrior_sword_attacks_32
+  - first:
+      213: -6666670168877621692
+    second: Warrior_sword_attacks_33
+  - first:
+      213: 7406238650976247205
+    second: Warrior_sword_attacks_34
+  - first:
+      213: -7885687665773546642
+    second: Warrior_sword_attacks_35
+  - first:
+      213: -4764418042841134445
+    second: Warrior_sword_attacks_36
+  - first:
+      213: 8232752745554760005
+    second: Warrior_sword_attacks_37
+  - first:
+      213: 3408480613060813063
+    second: Warrior_sword_attacks_38
+  - first:
+      213: -5004755756744865470
+    second: Warrior_sword_attacks_39
+  - first:
+      213: -80288691751381036
+    second: Warrior_sword_attacks_40
+  - first:
+      213: -1619415224603754070
+    second: Warrior_sword_attacks_41
+  - first:
+      213: -9201371918361384508
+    second: Warrior_sword_attacks_42
+  - first:
+      213: -6934606429031876208
+    second: Warrior_sword_attacks_43
+  - first:
+      213: -2163549711205778509
+    second: Warrior_sword_attacks_44
+  - first:
+      213: -1217084266297805939
+    second: Warrior_sword_attacks_45
+  - first:
+      213: -547751771223284660
+    second: Warrior_sword_attacks_46
+  - first:
+      213: -7805711231766643994
+    second: Warrior_sword_attacks_47
+  - first:
+      213: -7567630615021424063
+    second: Warrior_sword_attacks_48
+  - first:
+      213: -3711191498423120910
+    second: Warrior_sword_attacks_49
+  - first:
+      213: -3013585888702544903
+    second: Warrior_sword_attacks_50
+  - first:
+      213: -7662379449686600020
+    second: Warrior_sword_attacks_51
+  - first:
+      213: -414230998104311103
+    second: Warrior_sword_attacks_52
+  - first:
+      213: -7283712865310624571
+    second: Warrior_sword_attacks_53
+  - first:
+      213: 2195847346321454419
+    second: Warrior_sword_attacks_54
+  - first:
+      213: 6686366720457260584
+    second: Warrior_sword_attacks_55
+  - first:
+      213: -5058639260354685849
+    second: Warrior_sword_attacks_56
+  - first:
+      213: 5014635302749495037
+    second: Warrior_sword_attacks_57
+  - first:
+      213: -7294903401884516717
+    second: Warrior_sword_attacks_58
+  - first:
+      213: -2035927265921359865
+    second: Warrior_sword_attacks_59
+  - first:
+      213: 6822435184279879019
+    second: Warrior_sword_attacks_60
+  - first:
+      213: -2535115682880139931
+    second: Warrior_sword_attacks_61
+  - first:
+      213: -8377126354424315776
+    second: Warrior_sword_attacks_62
+  - first:
+      213: 576172593721705857
+    second: Warrior_sword_attacks_63
+  - first:
+      213: -3253511966689915979
+    second: Warrior_sword_attacks_64
+  - first:
+      213: -4865786554184400906
+    second: Warrior_sword_attacks_65
+  - first:
+      213: -111440392673740554
+    second: Warrior_sword_attacks_66
+  - first:
+      213: -5445264216694480729
+    second: Warrior_sword_attacks_67
+  - first:
+      213: 1584596134547978359
+    second: Warrior_sword_attacks_68
+  - first:
+      213: -2812915229425879663
+    second: Warrior_sword_attacks_69
+  - first:
+      213: 5828149273873321551
+    second: Warrior_sword_attacks_70
+  - first:
+      213: 6044623745978946894
+    second: Warrior_sword_attacks_71
+  - first:
+      213: -4491025486961740932
+    second: Warrior_sword_attacks_72
+  - first:
+      213: 8174967394567109557
+    second: Warrior_sword_attacks_73
+  - first:
+      213: 4137089752486144031
+    second: Warrior_sword_attacks_74
+  - first:
+      213: -9155381891001514050
+    second: Warrior_sword_attacks_75
+  - first:
+      213: 5777923902072167935
+    second: Warrior_sword_attacks_76
+  - first:
+      213: 2061189051603683662
+    second: Warrior_sword_attacks_77
+  - first:
+      213: -5141056930068778029
+    second: Warrior_sword_attacks_78
+  - first:
+      213: -307333484628237266
+    second: Warrior_sword_attacks_79
+  - first:
+      213: 9219403476859090743
+    second: Warrior_sword_attacks_80
+  - first:
+      213: 7782437837261342163
+    second: Warrior_sword_attacks_81
+  - first:
+      213: -8850492001182754215
+    second: Warrior_sword_attacks_82
+  - first:
+      213: -6454383718822900936
+    second: Warrior_sword_attacks_83
+  - first:
+      213: 809030854952129376
+    second: Warrior_sword_attacks_84
+  - first:
+      213: -4393171070941552062
+    second: Warrior_sword_attacks_85
+  - first:
+      213: 2163913898454169970
+    second: Warrior_sword_attacks_86
+  - first:
+      213: -7611608992405994925
+    second: Warrior_sword_attacks_87
+  - first:
+      213: -3795350955019938392
+    second: Warrior_sword_attacks_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 344
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3263d57dab5810300800000000000000
+      internalID: 216601294614115875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 344
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c524e80a3c57f980800000000000000
+      internalID: -8505227966938864188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 328
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4df5990d7f94f40800000000000000
+      internalID: 5713370077594637523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_3
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 328
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8434b6408fc1b6160800000000000000
+      internalID: 7019736295738655560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 328
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f90f6d143e38860800000000000000
+      internalID: 7531112873812074259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 332
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eb258d65b5a1770800000000000000
+      internalID: 8582272468462517821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_6
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 371
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13495c1d86cfc9b20800000000000000
+      internalID: 3142664167123948593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_7
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 328
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787946222ef156580800000000000000
+      internalID: -8834620037917272185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_8
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 359
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffccf927ed3f3ef0800000000000000
+      internalID: -126314201491910669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_9
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 335
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a40e498c0af18c0800000000000000
+      internalID: -4026322758494303716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_10
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 327
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb91d699317b1a690800000000000000
+      internalID: -7592586201963619909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_11
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 329
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7df7a0be79df2360800000000000000
+      internalID: 7147170271813172605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_12
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 327
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdeb4b6c5e2259c0800000000000000
+      internalID: -3940035749523755523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_13
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 344
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6191a9100cf3a8b60800000000000000
+      internalID: 7749076202737506582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_14
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 326
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3ea98baeb4da870800000000000000
+      internalID: 8695689927013884870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_15
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 344
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dc31637347294e0800000000000000
+      internalID: -1976389505982935679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_16
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 333
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811d7cbde60ec9ec0800000000000000
+      internalID: -3558722838791204584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_17
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 377
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a77199f581c25100800000000000000
+      internalID: 95351323290072999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_18
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 365
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09223054607cea030800000000000000
+      internalID: 3507959989509759632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_19
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 341
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac938387c32859250800000000000000
+      internalID: 5950805678866577866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_20
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 334
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76a63a35ad7c44e0800000000000000
+      internalID: -1996082386232236420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_21
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 337
+        width: 21
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017861437239be6c0800000000000000
+      internalID: -4113032038085916912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_22
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 264
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e01510554d519e0800000000000000
+      internalID: -1651180226802020833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_23
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 264
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b685dd438ec6daac0800000000000000
+      internalID: -3842295162502031253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_24
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 248
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff5936e917f05c20800000000000000
+      internalID: 3193323826414444532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_25
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 248
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d75378a89674950800000000000000
+      internalID: 6433226636416875818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_26
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 247
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c85e644306ad1120800000000000000
+      internalID: 2386245910539425986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_27
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 279
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e09a84b0a1986e0800000000000000
+      internalID: -1834906737410765257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 255
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64a0dfbf1a444820800000000000000
+      internalID: 2901525560156005485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_29
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 291
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33023cc069c73bb0800000000000000
+      internalID: -4956271447318068417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_30
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 248
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31bf1ed3d83b1560800000000000000
+      internalID: 7285479304817783100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_31
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 247
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab76810c0be7e070800000000000000
+      internalID: 8135729688665815979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_32
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 246
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805bcf2aec15f5ac0800000000000000
+      internalID: -3864280007321012984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_33
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 258
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e1b5d8dca3b73a0800000000000000
+      internalID: -6666670168877621692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_34
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 251
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad153920de38c660800000000000000
+      internalID: 7406238650976247205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_35
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 252
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6373ef19d8609290800000000000000
+      internalID: -7885687665773546642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_36
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 264
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a0ef2780361edb0800000000000000
+      internalID: -4764418042841134445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 285
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541d96ac00d904270800000000000000
+      internalID: 8232752745554760005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_38
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 261
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701ab450f0b5d4f20800000000000000
+      internalID: 3408480613060813063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_39
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 297
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24981a3d7298b8ab0800000000000000
+      internalID: -5004755756744865470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_40
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 253
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d79da83cd1c2eef0800000000000000
+      internalID: -80288691751381036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_41
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 264
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa142a9ee6ea689e0800000000000000
+      internalID: -1619415224603754070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_42
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 257
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9a0dfbdf82e4080800000000000000
+      internalID: -9201371918361384508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_43
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 254
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0993a64a13453cf90800000000000000
+      internalID: -6934606429031876208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_44
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 104
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3ea9200789f1e0800000000000000
+      internalID: -2163549711205778509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_45
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 184
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d833a95ee4c0c1fe0800000000000000
+      internalID: -1217084266297805939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_46
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 104
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44252b8aaef568f0800000000000000
+      internalID: -547751771223284660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_47
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 184
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eab54bbdfa8ca390800000000000000
+      internalID: -7805711231766643994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_48
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 163
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142f648fc006af690800000000000000
+      internalID: -7567630615021424063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_49
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 104
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb4a03bef23f7cc0800000000000000
+      internalID: -3711191498423120910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_50
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 115
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f341c3d9979d26d0800000000000000
+      internalID: -3013585888702544903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 182
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca65d2fcc72c9a590800000000000000
+      internalID: -7662379449686600020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_52
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 104
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca79071a1b504af0800000000000000
+      internalID: -414230998104311103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_53
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 122
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4b7316dbd0bea90800000000000000
+      internalID: -7283712865310624571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_54
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 161
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35579720787397e10800000000000000
+      internalID: 2195847346321454419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_55
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 183
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e39da3b1fbacc50800000000000000
+      internalID: 6686366720457260584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_56
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 143
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764d6bff46a1cc9b0800000000000000
+      internalID: -5058639260354685849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_57
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 104
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe548a3d30979540800000000000000
+      internalID: 5014635302749495037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_58
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 173
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e72eb810c43ca90800000000000000
+      internalID: -7294903401884516717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_59
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 160
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700a93e30feeeb3e0800000000000000
+      internalID: -2035927265921359865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_60
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 146
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6df02e37a82eae50800000000000000
+      internalID: 6822435184279879019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_61
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 184
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d4861d7b571dcd0800000000000000
+      internalID: -2535115682880139931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_62
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 161
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080c9fde6f77ebb80800000000000000
+      internalID: -8377126354424315776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_63
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 133
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185091adbe9fef700800000000000000
+      internalID: 576172593721705857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_64
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 139
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb07f8aa1439d2d0800000000000000
+      internalID: -3253511966689915979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_65
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 104
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff77f4b8e0497cb0800000000000000
+      internalID: -4865786554184400906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_66
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 157
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f83d05ad85147ef0800000000000000
+      internalID: -111440392673740554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_67
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 163
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0a7cf8b098e64b0800000000000000
+      internalID: -5445264216694480729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_68
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 115
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7787030f9cd9df510800000000000000
+      internalID: 1584596134547978359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_69
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 184
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195b8c6908486f8d0800000000000000
+      internalID: -2812915229425879663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_70
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 104
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e8b2fb2eeb1e050800000000000000
+      internalID: 5828149273873321551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_71
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 161
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4557fb6541d2e350800000000000000
+      internalID: 6044623745978946894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_72
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 122
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c737b643d1caca1c0800000000000000
+      internalID: -4491025486961740932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_73
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 184
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbb2935881537170800000000000000
+      internalID: 8174967394567109557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_74
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 104
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1868dce535e96930800000000000000
+      internalID: 4137089752486144031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_75
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 173
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb78fcb6dac81f080800000000000000
+      internalID: -9155381891001514050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_76
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 160
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd104a1d2f4f2050800000000000000
+      internalID: 5777923902072167935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_77
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 133
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4903c39580da9c10800000000000000
+      internalID: 2061189051603683662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_78
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 146
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3b039e5fb47a8b0800000000000000
+      internalID: -5141056930068778029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_79
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 184
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24a625f2d12cbbf0800000000000000
+      internalID: -307333484628237266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_80
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 104
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737ff2f9d96e1ff70800000000000000
+      internalID: 9219403476859090743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_81
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 161
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d58588daf5c00c60800000000000000
+      internalID: 7782437837261342163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_82
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 143
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ad016ba6cbc2580800000000000000
+      internalID: -8850492001182754215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_83
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 139
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b0f7b543c6d66a0800000000000000
+      internalID: -6454383718822900936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_84
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 104
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06390c1b6414a3b00800000000000000
+      internalID: 809030854952129376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_85
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5
+        width: 47
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242a10fdf225803c0800000000000000
+      internalID: -4393171070941552062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_86
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 2
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27934e9c934c70e10800000000000000
+      internalID: 2163913898454169970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_87
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 7
+        width: 50
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352c87e03f12e5690800000000000000
+      internalID: -7611608992405994925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_sword_attacks_88
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 24
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5d8104a64345bc0800000000000000
+      internalID: -3795350955019938392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Warrior_sword_attacks_0: 216601294614115875
+      Warrior_sword_attacks_1: -8505227966938864188
+      Warrior_sword_attacks_10: -7592586201963619909
+      Warrior_sword_attacks_11: 7147170271813172605
+      Warrior_sword_attacks_12: -3940035749523755523
+      Warrior_sword_attacks_13: 7749076202737506582
+      Warrior_sword_attacks_14: 8695689927013884870
+      Warrior_sword_attacks_15: -1976389505982935679
+      Warrior_sword_attacks_16: -3558722838791204584
+      Warrior_sword_attacks_17: 95351323290072999
+      Warrior_sword_attacks_18: 3507959989509759632
+      Warrior_sword_attacks_19: 5950805678866577866
+      Warrior_sword_attacks_2: 5713370077594637523
+      Warrior_sword_attacks_20: -1996082386232236420
+      Warrior_sword_attacks_21: -4113032038085916912
+      Warrior_sword_attacks_22: -1651180226802020833
+      Warrior_sword_attacks_23: -3842295162502031253
+      Warrior_sword_attacks_24: 3193323826414444532
+      Warrior_sword_attacks_25: 6433226636416875818
+      Warrior_sword_attacks_26: 2386245910539425986
+      Warrior_sword_attacks_27: -1834906737410765257
+      Warrior_sword_attacks_28: 2901525560156005485
+      Warrior_sword_attacks_29: -4956271447318068417
+      Warrior_sword_attacks_3: 7019736295738655560
+      Warrior_sword_attacks_30: 7285479304817783100
+      Warrior_sword_attacks_31: 8135729688665815979
+      Warrior_sword_attacks_32: -3864280007321012984
+      Warrior_sword_attacks_33: -6666670168877621692
+      Warrior_sword_attacks_34: 7406238650976247205
+      Warrior_sword_attacks_35: -7885687665773546642
+      Warrior_sword_attacks_36: -4764418042841134445
+      Warrior_sword_attacks_37: 8232752745554760005
+      Warrior_sword_attacks_38: 3408480613060813063
+      Warrior_sword_attacks_39: -5004755756744865470
+      Warrior_sword_attacks_4: 7531112873812074259
+      Warrior_sword_attacks_40: -80288691751381036
+      Warrior_sword_attacks_41: -1619415224603754070
+      Warrior_sword_attacks_42: -9201371918361384508
+      Warrior_sword_attacks_43: -6934606429031876208
+      Warrior_sword_attacks_44: -2163549711205778509
+      Warrior_sword_attacks_45: -1217084266297805939
+      Warrior_sword_attacks_46: -547751771223284660
+      Warrior_sword_attacks_47: -7805711231766643994
+      Warrior_sword_attacks_48: -7567630615021424063
+      Warrior_sword_attacks_49: -3711191498423120910
+      Warrior_sword_attacks_5: 8582272468462517821
+      Warrior_sword_attacks_50: -3013585888702544903
+      Warrior_sword_attacks_51: -7662379449686600020
+      Warrior_sword_attacks_52: -414230998104311103
+      Warrior_sword_attacks_53: -7283712865310624571
+      Warrior_sword_attacks_54: 2195847346321454419
+      Warrior_sword_attacks_55: 6686366720457260584
+      Warrior_sword_attacks_56: -5058639260354685849
+      Warrior_sword_attacks_57: 5014635302749495037
+      Warrior_sword_attacks_58: -7294903401884516717
+      Warrior_sword_attacks_59: -2035927265921359865
+      Warrior_sword_attacks_6: 3142664167123948593
+      Warrior_sword_attacks_60: 6822435184279879019
+      Warrior_sword_attacks_61: -2535115682880139931
+      Warrior_sword_attacks_62: -8377126354424315776
+      Warrior_sword_attacks_63: 576172593721705857
+      Warrior_sword_attacks_64: -3253511966689915979
+      Warrior_sword_attacks_65: -4865786554184400906
+      Warrior_sword_attacks_66: -111440392673740554
+      Warrior_sword_attacks_67: -5445264216694480729
+      Warrior_sword_attacks_68: 1584596134547978359
+      Warrior_sword_attacks_69: -2812915229425879663
+      Warrior_sword_attacks_7: -8834620037917272185
+      Warrior_sword_attacks_70: 5828149273873321551
+      Warrior_sword_attacks_71: 6044623745978946894
+      Warrior_sword_attacks_72: -4491025486961740932
+      Warrior_sword_attacks_73: 8174967394567109557
+      Warrior_sword_attacks_74: 4137089752486144031
+      Warrior_sword_attacks_75: -9155381891001514050
+      Warrior_sword_attacks_76: 5777923902072167935
+      Warrior_sword_attacks_77: 2061189051603683662
+      Warrior_sword_attacks_78: -5141056930068778029
+      Warrior_sword_attacks_79: -307333484628237266
+      Warrior_sword_attacks_8: -126314201491910669
+      Warrior_sword_attacks_80: 9219403476859090743
+      Warrior_sword_attacks_81: 7782437837261342163
+      Warrior_sword_attacks_82: -8850492001182754215
+      Warrior_sword_attacks_83: -6454383718822900936
+      Warrior_sword_attacks_84: 809030854952129376
+      Warrior_sword_attacks_85: -4393171070941552062
+      Warrior_sword_attacks_86: 2163913898454169970
+      Warrior_sword_attacks_87: -7611608992405994925
+      Warrior_sword_attacks_88: -3795350955019938392
+      Warrior_sword_attacks_9: -4026322758494303716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
