@@ -115,7 +115,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -129,7 +129,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -153,7 +153,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -207,10 +207,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_0
       rect:
         serializedVersion: 2
-        x: 30
-        y: 264
-        width: 22
-        height: 37
+        x: 0
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -229,10 +229,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_1
       rect:
         serializedVersion: 2
-        x: 110
-        y: 264
-        width: 29
-        height: 37
+        x: 80
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -251,10 +251,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 269
-        width: 17
-        height: 23
+        x: 160
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -273,10 +273,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_3
       rect:
         serializedVersion: 2
-        x: 191
-        y: 260
-        width: 34
-        height: 40
+        x: 240
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -295,10 +295,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_4
       rect:
         serializedVersion: 2
-        x: 271
-        y: 262
-        width: 34
-        height: 39
+        x: 320
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -317,10 +317,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_5
       rect:
         serializedVersion: 2
-        x: 351
-        y: 264
-        width: 18
-        height: 37
+        x: 400
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -339,10 +339,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_6
       rect:
         serializedVersion: 2
-        x: 431
-        y: 264
-        width: 18
-        height: 38
+        x: 0
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -361,10 +361,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_7
       rect:
         serializedVersion: 2
-        x: 28
-        y: 184
-        width: 22
-        height: 37
+        x: 80
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -383,10 +383,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_8
       rect:
         serializedVersion: 2
-        x: 95
-        y: 189
-        width: 17
-        height: 23
+        x: 160
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -405,10 +405,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_9
       rect:
         serializedVersion: 2
-        x: 101
-        y: 184
-        width: 29
-        height: 37
+        x: 240
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -427,10 +427,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_10
       rect:
         serializedVersion: 2
-        x: 175
-        y: 180
-        width: 34
-        height: 40
+        x: 320
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -449,10 +449,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_11
       rect:
         serializedVersion: 2
-        x: 255
-        y: 182
-        width: 34
-        height: 39
+        x: 400
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -471,10 +471,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_12
       rect:
         serializedVersion: 2
-        x: 351
-        y: 184
-        width: 18
-        height: 37
+        x: 0
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -493,10 +493,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_13
       rect:
         serializedVersion: 2
-        x: 431
-        y: 184
-        width: 18
-        height: 38
+        x: 80
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -515,10 +515,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_14
       rect:
         serializedVersion: 2
-        x: 30
-        y: 104
-        width: 29
-        height: 37
+        x: 160
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -537,10 +537,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_15
       rect:
         serializedVersion: 2
-        x: 101
-        y: 95
-        width: 42
-        height: 46
+        x: 240
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -559,10 +559,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_16
       rect:
         serializedVersion: 2
-        x: 176
-        y: 95
-        width: 40
-        height: 46
+        x: 320
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -581,10 +581,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_17
       rect:
         serializedVersion: 2
-        x: 260
-        y: 98
-        width: 8
-        height: 6
+        x: 400
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -603,10 +603,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_18
       rect:
         serializedVersion: 2
-        x: 264
-        y: 95
-        width: 29
-        height: 46
+        x: 0
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -625,10 +625,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_19
       rect:
         serializedVersion: 2
-        x: 345
-        y: 104
-        width: 25
-        height: 37
+        x: 80
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -647,10 +647,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_20
       rect:
         serializedVersion: 2
-        x: 429
-        y: 104
-        width: 22
-        height: 37
+        x: 160
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -669,10 +669,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_21
       rect:
         serializedVersion: 2
-        x: 31
-        y: 24
-        width: 33
-        height: 36
+        x: 240
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -691,10 +691,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_22
       rect:
         serializedVersion: 2
-        x: 101
-        y: 24
-        width: 42
-        height: 41
+        x: 320
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -713,10 +713,10 @@ TextureImporter:
       name: Warrior_dagger_attacks_23
       rect:
         serializedVersion: 2
-        x: 177
-        y: 24
-        width: 32
-        height: 38
+        x: 400
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -731,77 +731,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Warrior_dagger_attacks_24
-      rect:
-        serializedVersion: 2
-        x: 257
-        y: 24
-        width: 32
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d15bbddf446b63980800000000000000
-      internalID: -8559453634337983203
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_dagger_attacks_25
-      rect:
-        serializedVersion: 2
-        x: 350
-        y: 24
-        width: 20
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 35cccd631ffdce0c0800000000000000
-      internalID: -4545011696823120813
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_dagger_attacks_26
-      rect:
-        serializedVersion: 2
-        x: 429
-        y: 24
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c6eac641f97bc700800000000000000
-      internalID: 561676655719540421
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 50df2bb223e1a9641a97113a8ff0f639
     internalID: 0
     vertices: []
     indices: 
@@ -828,9 +762,6 @@ TextureImporter:
       Warrior_dagger_attacks_21: 6557948813400521698
       Warrior_dagger_attacks_22: -2427103864414343343
       Warrior_dagger_attacks_23: 8505007648920030884
-      Warrior_dagger_attacks_24: -8559453634337983203
-      Warrior_dagger_attacks_25: -4545011696823120813
-      Warrior_dagger_attacks_26: 561676655719540421
       Warrior_dagger_attacks_3: -6423083107243566620
       Warrior_dagger_attacks_4: -5345059845234636474
       Warrior_dagger_attacks_5: -217308625627386510

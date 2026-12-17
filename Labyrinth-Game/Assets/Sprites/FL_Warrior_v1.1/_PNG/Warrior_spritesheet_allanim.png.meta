@@ -697,7 +697,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -711,7 +711,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -735,7 +735,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -789,10 +789,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 1144
-        width: 18
-        height: 38
+        x: 0
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -811,10 +811,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_1
       rect:
         serializedVersion: 2
-        x: 111
-        y: 1144
-        width: 18
-        height: 38
+        x: 80
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -833,10 +833,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_2
       rect:
         serializedVersion: 2
-        x: 191
-        y: 1144
-        width: 18
-        height: 38
+        x: 160
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -855,10 +855,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_3
       rect:
         serializedVersion: 2
-        x: 271
-        y: 1144
-        width: 18
-        height: 38
+        x: 240
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -877,10 +877,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_4
       rect:
         serializedVersion: 2
-        x: 351
-        y: 1144
-        width: 18
-        height: 37
+        x: 320
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -899,10 +899,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_5
       rect:
         serializedVersion: 2
-        x: 431
-        y: 1144
-        width: 18
-        height: 37
+        x: 400
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -921,10 +921,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_6
       rect:
         serializedVersion: 2
-        x: 511
-        y: 1144
-        width: 18
-        height: 37
+        x: 480
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -943,10 +943,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_7
       rect:
         serializedVersion: 2
-        x: 591
-        y: 1144
-        width: 18
-        height: 37
+        x: 560
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -965,10 +965,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_8
       rect:
         serializedVersion: 2
-        x: 671
-        y: 1144
-        width: 18
-        height: 38
+        x: 640
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -987,10 +987,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_9
       rect:
         serializedVersion: 2
-        x: 751
-        y: 1144
-        width: 18
-        height: 38
+        x: 720
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1009,10 +1009,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_10
       rect:
         serializedVersion: 2
-        x: 831
-        y: 1144
-        width: 18
-        height: 38
+        x: 800
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1031,10 +1031,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_11
       rect:
         serializedVersion: 2
-        x: 911
-        y: 1144
-        width: 18
-        height: 38
+        x: 880
+        y: 1120
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1053,10 +1053,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_12
       rect:
         serializedVersion: 2
-        x: 31
-        y: 1064
-        width: 18
-        height: 38
+        x: 0
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1075,10 +1075,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_13
       rect:
         serializedVersion: 2
-        x: 111
-        y: 1064
-        width: 18
-        height: 38
+        x: 80
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1097,10 +1097,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_14
       rect:
         serializedVersion: 2
-        x: 191
-        y: 1064
-        width: 18
-        height: 38
+        x: 160
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1119,10 +1119,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_15
       rect:
         serializedVersion: 2
-        x: 271
-        y: 1064
-        width: 18
-        height: 37
+        x: 240
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1141,10 +1141,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_16
       rect:
         serializedVersion: 2
-        x: 351
-        y: 1064
-        width: 18
-        height: 37
+        x: 320
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1163,10 +1163,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_17
       rect:
         serializedVersion: 2
-        x: 431
-        y: 1064
-        width: 18
-        height: 37
+        x: 400
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1185,10 +1185,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_18
       rect:
         serializedVersion: 2
-        x: 511
-        y: 1064
-        width: 18
-        height: 38
+        x: 480
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1207,10 +1207,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_19
       rect:
         serializedVersion: 2
-        x: 591
-        y: 1064
-        width: 18
-        height: 38
+        x: 560
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1229,10 +1229,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_20
       rect:
         serializedVersion: 2
-        x: 669
-        y: 1064
-        width: 22
-        height: 37
+        x: 640
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1251,10 +1251,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_21
       rect:
         serializedVersion: 2
-        x: 749
-        y: 1064
-        width: 22
-        height: 37
+        x: 720
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1273,10 +1273,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_22
       rect:
         serializedVersion: 2
-        x: 829
-        y: 1064
-        width: 22
-        height: 37
+        x: 800
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1295,10 +1295,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_23
       rect:
         serializedVersion: 2
-        x: 909
-        y: 1064
-        width: 22
-        height: 37
+        x: 880
+        y: 1040
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1317,10 +1317,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_24
       rect:
         serializedVersion: 2
-        x: 29
-        y: 984
-        width: 22
-        height: 37
+        x: 0
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1339,10 +1339,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_25
       rect:
         serializedVersion: 2
-        x: 109
-        y: 984
-        width: 22
-        height: 37
+        x: 80
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1361,10 +1361,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_26
       rect:
         serializedVersion: 2
-        x: 189
-        y: 984
-        width: 22
-        height: 37
+        x: 160
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1383,10 +1383,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_27
       rect:
         serializedVersion: 2
-        x: 269
-        y: 984
-        width: 22
-        height: 37
+        x: 240
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1405,10 +1405,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_28
       rect:
         serializedVersion: 2
-        x: 349
-        y: 984
-        width: 22
-        height: 37
+        x: 320
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1427,10 +1427,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_29
       rect:
         serializedVersion: 2
-        x: 429
-        y: 984
-        width: 22
-        height: 37
+        x: 400
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1449,10 +1449,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_30
       rect:
         serializedVersion: 2
-        x: 509
-        y: 984
-        width: 22
-        height: 37
+        x: 480
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1471,10 +1471,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_31
       rect:
         serializedVersion: 2
-        x: 589
-        y: 984
-        width: 22
-        height: 37
+        x: 560
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1493,10 +1493,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_32
       rect:
         serializedVersion: 2
-        x: 669
-        y: 984
-        width: 22
-        height: 37
+        x: 640
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1515,10 +1515,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_33
       rect:
         serializedVersion: 2
-        x: 749
-        y: 984
-        width: 22
-        height: 37
+        x: 720
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1537,10 +1537,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_34
       rect:
         serializedVersion: 2
-        x: 829
-        y: 984
-        width: 22
-        height: 37
+        x: 800
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1559,10 +1559,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_35
       rect:
         serializedVersion: 2
-        x: 909
-        y: 984
-        width: 22
-        height: 37
+        x: 880
+        y: 960
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1581,10 +1581,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_36
       rect:
         serializedVersion: 2
-        x: 29
-        y: 904
-        width: 22
-        height: 37
+        x: 0
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1603,10 +1603,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_37
       rect:
         serializedVersion: 2
-        x: 109
-        y: 904
-        width: 22
-        height: 37
+        x: 80
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1625,10 +1625,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_38
       rect:
         serializedVersion: 2
-        x: 189
-        y: 904
-        width: 22
-        height: 37
+        x: 160
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1647,10 +1647,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_39
       rect:
         serializedVersion: 2
-        x: 269
-        y: 904
-        width: 22
-        height: 37
+        x: 240
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1669,10 +1669,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_40
       rect:
         serializedVersion: 2
-        x: 351
-        y: 904
-        width: 19
-        height: 39
+        x: 320
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1691,10 +1691,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_41
       rect:
         serializedVersion: 2
-        x: 430
-        y: 904
-        width: 21
-        height: 38
+        x: 400
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1713,10 +1713,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_42
       rect:
         serializedVersion: 2
-        x: 510
-        y: 904
-        width: 19
-        height: 39
+        x: 480
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1735,10 +1735,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_43
       rect:
         serializedVersion: 2
-        x: 591
-        y: 904
-        width: 18
-        height: 39
+        x: 560
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1757,10 +1757,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_44
       rect:
         serializedVersion: 2
-        x: 671
-        y: 904
-        width: 18
-        height: 39
+        x: 640
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1779,10 +1779,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_45
       rect:
         serializedVersion: 2
-        x: 751
-        y: 904
-        width: 18
-        height: 38
+        x: 720
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1801,10 +1801,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_46
       rect:
         serializedVersion: 2
-        x: 831
-        y: 904
-        width: 18
-        height: 39
+        x: 800
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1823,10 +1823,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_47
       rect:
         serializedVersion: 2
-        x: 911
-        y: 904
-        width: 18
-        height: 39
+        x: 880
+        y: 880
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1845,10 +1845,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_48
       rect:
         serializedVersion: 2
-        x: 31
-        y: 823
-        width: 19
-        height: 39
+        x: 0
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1867,10 +1867,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_49
       rect:
         serializedVersion: 2
-        x: 110
-        y: 823
-        width: 19
-        height: 39
+        x: 80
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1889,10 +1889,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_50
       rect:
         serializedVersion: 2
-        x: 191
-        y: 823
-        width: 18
-        height: 39
+        x: 160
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1911,10 +1911,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_51
       rect:
         serializedVersion: 2
-        x: 271
-        y: 822
-        width: 18
-        height: 39
+        x: 240
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1933,10 +1933,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_52
       rect:
         serializedVersion: 2
-        x: 350
-        y: 824
-        width: 19
-        height: 39
+        x: 320
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1955,10 +1955,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_53
       rect:
         serializedVersion: 2
-        x: 429
-        y: 824
-        width: 21
-        height: 38
+        x: 400
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1977,10 +1977,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_54
       rect:
         serializedVersion: 2
-        x: 511
-        y: 824
-        width: 19
-        height: 39
+        x: 480
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1999,10 +1999,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_55
       rect:
         serializedVersion: 2
-        x: 591
-        y: 824
-        width: 18
-        height: 39
+        x: 560
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2021,10 +2021,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_56
       rect:
         serializedVersion: 2
-        x: 671
-        y: 824
-        width: 18
-        height: 39
+        x: 640
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2043,10 +2043,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_57
       rect:
         serializedVersion: 2
-        x: 751
-        y: 824
-        width: 18
-        height: 38
+        x: 720
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2065,10 +2065,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_58
       rect:
         serializedVersion: 2
-        x: 831
-        y: 824
-        width: 18
-        height: 39
+        x: 800
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2087,10 +2087,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_59
       rect:
         serializedVersion: 2
-        x: 911
-        y: 824
-        width: 18
-        height: 39
+        x: 880
+        y: 800
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2109,10 +2109,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_60
       rect:
         serializedVersion: 2
-        x: 30
-        y: 744
-        width: 19
-        height: 39
+        x: 0
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2131,10 +2131,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_61
       rect:
         serializedVersion: 2
-        x: 111
-        y: 744
-        width: 19
-        height: 39
+        x: 80
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2153,10 +2153,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_62
       rect:
         serializedVersion: 2
-        x: 191
-        y: 744
-        width: 18
-        height: 39
+        x: 160
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2175,10 +2175,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_63
       rect:
         serializedVersion: 2
-        x: 271
-        y: 744
-        width: 18
-        height: 39
+        x: 240
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2197,10 +2197,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_64
       rect:
         serializedVersion: 2
-        x: 349
-        y: 744
-        width: 21
-        height: 38
+        x: 320
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2219,10 +2219,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_65
       rect:
         serializedVersion: 2
-        x: 429
-        y: 744
-        width: 21
-        height: 37
+        x: 400
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2241,10 +2241,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_66
       rect:
         serializedVersion: 2
-        x: 509
-        y: 744
-        width: 22
-        height: 38
+        x: 480
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2263,10 +2263,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_67
       rect:
         serializedVersion: 2
-        x: 589
-        y: 744
-        width: 22
-        height: 38
+        x: 560
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2285,10 +2285,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_68
       rect:
         serializedVersion: 2
-        x: 670
-        y: 744
-        width: 21
-        height: 39
+        x: 640
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2307,10 +2307,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_69
       rect:
         serializedVersion: 2
-        x: 750
-        y: 744
-        width: 21
-        height: 38
+        x: 720
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2329,10 +2329,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_70
       rect:
         serializedVersion: 2
-        x: 829
-        y: 744
-        width: 22
-        height: 39
+        x: 800
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2351,10 +2351,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_71
       rect:
         serializedVersion: 2
-        x: 909
-        y: 744
-        width: 22
-        height: 39
+        x: 880
+        y: 720
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2373,10 +2373,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_72
       rect:
         serializedVersion: 2
-        x: 29
-        y: 664
-        width: 21
-        height: 38
+        x: 0
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2395,10 +2395,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_73
       rect:
         serializedVersion: 2
-        x: 109
-        y: 664
-        width: 22
-        height: 38
+        x: 80
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2417,10 +2417,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_74
       rect:
         serializedVersion: 2
-        x: 190
-        y: 664
-        width: 21
-        height: 39
+        x: 160
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2439,10 +2439,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_75
       rect:
         serializedVersion: 2
-        x: 269
-        y: 664
-        width: 22
-        height: 39
+        x: 240
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2461,10 +2461,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_76
       rect:
         serializedVersion: 2
-        x: 349
-        y: 664
-        width: 22
-        height: 38
+        x: 320
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2483,10 +2483,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_77
       rect:
         serializedVersion: 2
-        x: 429
-        y: 664
-        width: 22
-        height: 37
+        x: 400
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2505,10 +2505,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_78
       rect:
         serializedVersion: 2
-        x: 509
-        y: 664
-        width: 22
-        height: 38
+        x: 480
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2527,10 +2527,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_79
       rect:
         serializedVersion: 2
-        x: 590
-        y: 664
-        width: 20
-        height: 38
+        x: 560
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2549,10 +2549,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_80
       rect:
         serializedVersion: 2
-        x: 669
-        y: 664
-        width: 22
-        height: 38
+        x: 640
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2571,10 +2571,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_81
       rect:
         serializedVersion: 2
-        x: 749
-        y: 664
-        width: 22
-        height: 37
+        x: 720
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2593,10 +2593,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_82
       rect:
         serializedVersion: 2
-        x: 829
-        y: 664
-        width: 22
-        height: 38
+        x: 800
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2615,10 +2615,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_83
       rect:
         serializedVersion: 2
-        x: 910
-        y: 664
-        width: 20
-        height: 38
+        x: 880
+        y: 640
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2637,10 +2637,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_84
       rect:
         serializedVersion: 2
-        x: 29
-        y: 584
-        width: 22
-        height: 39
+        x: 0
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2659,10 +2659,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_85
       rect:
         serializedVersion: 2
-        x: 110
-        y: 584
-        width: 20
-        height: 38
+        x: 80
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2681,10 +2681,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_86
       rect:
         serializedVersion: 2
-        x: 189
-        y: 584
-        width: 22
-        height: 38
+        x: 160
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2703,10 +2703,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_87
       rect:
         serializedVersion: 2
-        x: 270
-        y: 584
-        width: 21
-        height: 38
+        x: 240
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2725,10 +2725,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_88
       rect:
         serializedVersion: 2
-        x: 350
-        y: 584
-        width: 22
-        height: 37
+        x: 320
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2747,10 +2747,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_89
       rect:
         serializedVersion: 2
-        x: 430
-        y: 584
-        width: 29
-        height: 37
+        x: 400
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2769,10 +2769,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_90
       rect:
         serializedVersion: 2
-        x: 448
-        y: 589
-        width: 17
-        height: 23
+        x: 480
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2791,10 +2791,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_91
       rect:
         serializedVersion: 2
-        x: 511
-        y: 580
-        width: 34
-        height: 40
+        x: 560
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2813,10 +2813,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_92
       rect:
         serializedVersion: 2
-        x: 591
-        y: 582
-        width: 34
-        height: 39
+        x: 640
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2835,10 +2835,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_93
       rect:
         serializedVersion: 2
-        x: 671
-        y: 584
-        width: 18
-        height: 37
+        x: 720
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2857,10 +2857,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_94
       rect:
         serializedVersion: 2
-        x: 751
-        y: 584
-        width: 18
-        height: 38
+        x: 800
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2879,10 +2879,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_95
       rect:
         serializedVersion: 2
-        x: 828
-        y: 584
-        width: 22
-        height: 37
+        x: 880
+        y: 560
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2901,10 +2901,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_96
       rect:
         serializedVersion: 2
-        x: 895
-        y: 589
-        width: 17
-        height: 23
+        x: 0
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2923,10 +2923,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_97
       rect:
         serializedVersion: 2
-        x: 901
-        y: 584
-        width: 29
-        height: 37
+        x: 80
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2945,10 +2945,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_98
       rect:
         serializedVersion: 2
-        x: 15
-        y: 500
-        width: 34
-        height: 40
+        x: 160
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2967,10 +2967,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_99
       rect:
         serializedVersion: 2
-        x: 95
-        y: 502
-        width: 34
-        height: 39
+        x: 240
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2989,10 +2989,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_100
       rect:
         serializedVersion: 2
-        x: 191
-        y: 504
-        width: 18
-        height: 37
+        x: 320
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3011,10 +3011,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_101
       rect:
         serializedVersion: 2
-        x: 271
-        y: 504
-        width: 18
-        height: 38
+        x: 400
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3033,10 +3033,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_102
       rect:
         serializedVersion: 2
-        x: 350
-        y: 504
-        width: 29
-        height: 37
+        x: 480
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3055,10 +3055,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_103
       rect:
         serializedVersion: 2
-        x: 421
-        y: 495
-        width: 42
-        height: 46
+        x: 560
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3077,10 +3077,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_104
       rect:
         serializedVersion: 2
-        x: 496
-        y: 495
-        width: 40
-        height: 46
+        x: 640
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3099,10 +3099,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_105
       rect:
         serializedVersion: 2
-        x: 580
-        y: 498
-        width: 8
-        height: 6
+        x: 720
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3121,10 +3121,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_106
       rect:
         serializedVersion: 2
-        x: 584
-        y: 495
-        width: 29
-        height: 46
+        x: 800
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3143,10 +3143,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_107
       rect:
         serializedVersion: 2
-        x: 665
-        y: 504
-        width: 25
-        height: 37
+        x: 880
+        y: 480
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3165,10 +3165,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_108
       rect:
         serializedVersion: 2
-        x: 749
-        y: 504
-        width: 22
-        height: 37
+        x: 0
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3187,10 +3187,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_109
       rect:
         serializedVersion: 2
-        x: 831
-        y: 504
-        width: 33
-        height: 36
+        x: 80
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3209,10 +3209,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_110
       rect:
         serializedVersion: 2
-        x: 901
-        y: 504
-        width: 42
-        height: 41
+        x: 160
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3231,10 +3231,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_111
       rect:
         serializedVersion: 2
-        x: 17
-        y: 424
-        width: 32
-        height: 38
+        x: 240
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3253,10 +3253,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_112
       rect:
         serializedVersion: 2
-        x: 97
-        y: 424
-        width: 32
-        height: 38
+        x: 320
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3275,10 +3275,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_113
       rect:
         serializedVersion: 2
-        x: 190
-        y: 424
-        width: 20
-        height: 36
+        x: 400
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3297,10 +3297,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_114
       rect:
         serializedVersion: 2
-        x: 269
-        y: 424
-        width: 22
-        height: 37
+        x: 480
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3319,10 +3319,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_115
       rect:
         serializedVersion: 2
-        x: 335
-        y: 424
-        width: 37
-        height: 41
+        x: 560
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3341,10 +3341,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_116
       rect:
         serializedVersion: 2
-        x: 417
-        y: 424
-        width: 36
-        height: 41
+        x: 640
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3363,10 +3363,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_117
       rect:
         serializedVersion: 2
-        x: 507
-        y: 408
-        width: 51
-        height: 61
+        x: 720
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3385,10 +3385,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_118
       rect:
         serializedVersion: 2
-        x: 584
-        y: 407
-        width: 25
-        height: 52
+        x: 800
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3407,10 +3407,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_119
       rect:
         serializedVersion: 2
-        x: 599
-        y: 411
-        width: 40
-        height: 54
+        x: 880
+        y: 400
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3429,10 +3429,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_120
       rect:
         serializedVersion: 2
-        x: 660
-        y: 411
-        width: 32
-        height: 48
+        x: 0
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3451,10 +3451,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_121
       rect:
         serializedVersion: 2
-        x: 696
-        y: 455
-        width: 18
-        height: 9
+        x: 80
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3473,10 +3473,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_122
       rect:
         serializedVersion: 2
-        x: 698
-        y: 412
-        width: 13
-        height: 9
+        x: 160
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3495,10 +3495,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_123
       rect:
         serializedVersion: 2
-        x: 709
-        y: 443
-        width: 11
-        height: 14
+        x: 240
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3517,10 +3517,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_124
       rect:
         serializedVersion: 2
-        x: 713
-        y: 419
-        width: 7
-        height: 23
+        x: 320
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3539,10 +3539,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_125
       rect:
         serializedVersion: 2
-        x: 735
-        y: 411
-        width: 37
-        height: 48
+        x: 400
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3561,10 +3561,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_126
       rect:
         serializedVersion: 2
-        x: 779
-        y: 414
-        width: 22
-        height: 50
+        x: 480
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3583,10 +3583,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_127
       rect:
         serializedVersion: 2
-        x: 818
-        y: 411
-        width: 60
-        height: 58
+        x: 560
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3605,10 +3605,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_128
       rect:
         serializedVersion: 2
-        x: 897
-        y: 424
-        width: 35
-        height: 39
+        x: 640
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3627,10 +3627,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_129
       rect:
         serializedVersion: 2
-        x: 919
-        y: 415
-        width: 40
-        height: 54
+        x: 720
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3649,10 +3649,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_130
       rect:
         serializedVersion: 2
-        x: 17
-        y: 344
-        width: 35
-        height: 45
+        x: 800
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3671,10 +3671,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_131
       rect:
         serializedVersion: 2
-        x: 58
-        y: 379
-        width: 13
-        height: 9
+        x: 880
+        y: 320
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3693,10 +3693,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_132
       rect:
         serializedVersion: 2
-        x: 73
-        y: 358
-        width: 7
-        height: 23
+        x: 0
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3715,10 +3715,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_133
       rect:
         serializedVersion: 2
-        x: 97
-        y: 344
-        width: 64
-        height: 45
+        x: 80
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3737,10 +3737,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_134
       rect:
         serializedVersion: 2
-        x: 188
-        y: 344
-        width: 37
-        height: 41
+        x: 160
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3759,10 +3759,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_135
       rect:
         serializedVersion: 2
-        x: 267
-        y: 344
-        width: 36
-        height: 41
+        x: 240
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3781,10 +3781,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_136
       rect:
         serializedVersion: 2
-        x: 322
-        y: 328
-        width: 51
-        height: 61
+        x: 320
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3803,10 +3803,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_137
       rect:
         serializedVersion: 2
-        x: 401
-        y: 331
-        width: 40
-        height: 54
+        x: 400
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3825,10 +3825,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_138
       rect:
         serializedVersion: 2
-        x: 431
-        y: 327
-        width: 25
-        height: 52
+        x: 480
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3847,10 +3847,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_139
       rect:
         serializedVersion: 2
-        x: 486
-        y: 375
-        width: 18
-        height: 9
+        x: 560
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3869,10 +3869,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_140
       rect:
         serializedVersion: 2
-        x: 508
-        y: 331
-        width: 32
-        height: 48
+        x: 640
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3891,10 +3891,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_141
       rect:
         serializedVersion: 2
-        x: 559
-        y: 334
-        width: 22
-        height: 50
+        x: 720
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3913,10 +3913,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_142
       rect:
         serializedVersion: 2
-        x: 588
-        y: 331
-        width: 37
-        height: 48
+        x: 800
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3935,10 +3935,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_143
       rect:
         serializedVersion: 2
-        x: 642
-        y: 331
-        width: 60
-        height: 58
+        x: 880
+        y: 240
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3957,10 +3957,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_144
       rect:
         serializedVersion: 2
-        x: 721
-        y: 335
-        width: 40
-        height: 54
+        x: 0
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -3979,10 +3979,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_145
       rect:
         serializedVersion: 2
-        x: 748
-        y: 344
-        width: 35
-        height: 39
+        x: 80
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4001,10 +4001,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_146
       rect:
         serializedVersion: 2
-        x: 800
-        y: 358
-        width: 7
-        height: 23
+        x: 160
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4023,10 +4023,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_147
       rect:
         serializedVersion: 2
-        x: 809
-        y: 379
-        width: 13
-        height: 9
+        x: 240
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4045,10 +4045,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_148
       rect:
         serializedVersion: 2
-        x: 828
-        y: 344
-        width: 35
-        height: 45
+        x: 320
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4067,10 +4067,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_149
       rect:
         serializedVersion: 2
-        x: 879
-        y: 344
-        width: 64
-        height: 45
+        x: 400
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4090,9 +4090,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 480
-        y: 363
-        width: 11
-        height: 14
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4111,10 +4111,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_151
       rect:
         serializedVersion: 2
-        x: 56
-        y: 336
-        width: 18
-        height: 9
+        x: 560
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4133,10 +4133,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_152
       rect:
         serializedVersion: 2
-        x: 69
-        y: 343
-        width: 11
-        height: 14
+        x: 640
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4155,10 +4155,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_153
       rect:
         serializedVersion: 2
-        x: 139
-        y: 336
-        width: 16
-        height: 9
+        x: 720
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4177,10 +4177,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_154
       rect:
         serializedVersion: 2
-        x: 480
-        y: 339
-        width: 7
-        height: 23
+        x: 800
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4199,10 +4199,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_155
       rect:
         serializedVersion: 2
-        x: 800
-        y: 343
-        width: 11
-        height: 14
+        x: 880
+        y: 160
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4221,10 +4221,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_156
       rect:
         serializedVersion: 2
-        x: 806
-        y: 336
-        width: 18
-        height: 9
+        x: 0
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4243,10 +4243,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_157
       rect:
         serializedVersion: 2
-        x: 885
-        y: 336
-        width: 16
-        height: 9
+        x: 80
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4265,10 +4265,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_158
       rect:
         serializedVersion: 2
-        x: 489
-        y: 332
-        width: 13
-        height: 9
+        x: 160
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4287,10 +4287,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_159
       rect:
         serializedVersion: 2
-        x: 29
-        y: 264
-        width: 27
-        height: 49
+        x: 240
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4309,10 +4309,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_160
       rect:
         serializedVersion: 2
-        x: 109
-        y: 264
-        width: 20
-        height: 41
+        x: 320
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4331,10 +4331,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_161
       rect:
         serializedVersion: 2
-        x: 171
-        y: 243
-        width: 57
-        height: 43
+        x: 400
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4353,10 +4353,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_162
       rect:
         serializedVersion: 2
-        x: 191
-        y: 262
-        width: 39
-        height: 38
+        x: 480
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4375,10 +4375,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_163
       rect:
         serializedVersion: 2
-        x: 250
-        y: 219
-        width: 59
-        height: 59
+        x: 560
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4397,10 +4397,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_164
       rect:
         serializedVersion: 2
-        x: 271
-        y: 263
-        width: 40
-        height: 37
+        x: 640
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4419,10 +4419,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_165
       rect:
         serializedVersion: 2
-        x: 335
-        y: 253
-        width: 6
-        height: 14
+        x: 720
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4441,10 +4441,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_166
       rect:
         serializedVersion: 2
-        x: 351
-        y: 264
-        width: 40
-        height: 36
+        x: 800
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4463,10 +4463,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_167
       rect:
         serializedVersion: 2
-        x: 418
-        y: 239
-        width: 54
-        height: 61
+        x: 880
+        y: 80
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4485,10 +4485,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_168
       rect:
         serializedVersion: 2
-        x: 491
-        y: 243
-        width: 57
-        height: 43
+        x: 0
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4507,10 +4507,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_169
       rect:
         serializedVersion: 2
-        x: 509
-        y: 264
-        width: 25
-        height: 49
+        x: 80
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4529,10 +4529,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_170
       rect:
         serializedVersion: 2
-        x: 569
-        y: 219
-        width: 61
-        height: 59
+        x: 160
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4551,10 +4551,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_171
       rect:
         serializedVersion: 2
-        x: 589
-        y: 264
-        width: 27
-        height: 50
+        x: 240
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4573,10 +4573,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_172
       rect:
         serializedVersion: 2
-        x: 648
-        y: 253
-        width: 6
-        height: 14
+        x: 320
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4595,10 +4595,10 @@ TextureImporter:
       name: Warrior_spritesheet_allanim_173
       rect:
         serializedVersion: 2
-        x: 670
-        y: 264
-        width: 26
-        height: 49
+        x: 400
+        y: 0
+        width: 80
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4613,1045 +4613,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_174
-      rect:
-        serializedVersion: 2
-        x: 726
-        y: 239
-        width: 54
-        height: 74
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8c08d47221a6bb930800000000000000
-      internalID: 4160035307008131272
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_175
-      rect:
-        serializedVersion: 2
-        x: 828
-        y: 264
-        width: 24
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3d0312e99b6b33e50800000000000000
-      internalID: 6787969971715649747
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_176
-      rect:
-        serializedVersion: 2
-        x: 907
-        y: 264
-        width: 25
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c311e71daa8b0cbd0800000000000000
-      internalID: -2611884740076236484
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_177
-      rect:
-        serializedVersion: 2
-        x: 339
-        y: 240
-        width: 35
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 06a751a7aeca8b310800000000000000
-      internalID: 1421075805505944160
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_178
-      rect:
-        serializedVersion: 2
-        x: 372
-        y: 241
-        width: 19
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: acf41a8244a60f3a0800000000000000
-      internalID: -6633685410144759862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_179
-      rect:
-        serializedVersion: 2
-        x: 652
-        y: 240
-        width: 35
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc8fe8dad2e0eeb10800000000000000
-      internalID: 2012561672829335755
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_180
-      rect:
-        serializedVersion: 2
-        x: 685
-        y: 241
-        width: 19
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8271ddede74f69cf0800000000000000
-      internalID: -245740303903025368
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_181
-      rect:
-        serializedVersion: 2
-        x: 12
-        y: 195
-        width: 57
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fd122278282c92000800000000000000
-      internalID: 11754339913834975
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_182
-      rect:
-        serializedVersion: 2
-        x: 91
-        y: 202
-        width: 57
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cca1b651dfa07bd30800000000000000
-      internalID: 4447035239153998540
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_183
-      rect:
-        serializedVersion: 2
-        x: 170
-        y: 223
-        width: 19
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 515aa9589d3db4720800000000000000
-      internalID: 2831589721935357205
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_184
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 226
-        width: 35
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d35d742db78da14d0800000000000000
-      internalID: -3162977761953852099
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_185
-      rect:
-        serializedVersion: 2
-        x: 220
-        y: 213
-        width: 6
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f60483f58a366040800000000000000
-      internalID: 4640460813042452216
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_186
-      rect:
-        serializedVersion: 2
-        x: 331
-        y: 195
-        width: 57
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8e229066a1cef8390800000000000000
-      internalID: -7813767230339341592
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_187
-      rect:
-        serializedVersion: 2
-        x: 412
-        y: 202
-        width: 57
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28863885292e914f0800000000000000
-      internalID: -857405135859259262
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_188
-      rect:
-        serializedVersion: 2
-        x: 494
-        y: 213
-        width: 6
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 682f6250210e3a730800000000000000
-      internalID: 4009294461290345094
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_189
-      rect:
-        serializedVersion: 2
-        x: 498
-        y: 226
-        width: 35
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e923147cacd8cb8e0800000000000000
-      internalID: -1676309059222818146
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_190
-      rect:
-        serializedVersion: 2
-        x: 531
-        y: 223
-        width: 19
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 380946e224df5db50800000000000000
-      internalID: 6617473688178823299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_191
-      rect:
-        serializedVersion: 2
-        x: 642
-        y: 165
-        width: 47
-        height: 70
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b606f2f3192786e90800000000000000
-      internalID: -7032244849983135637
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_192
-      rect:
-        serializedVersion: 2
-        x: 828
-        y: 167
-        width: 50
-        height: 67
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 938b484557da10db0800000000000000
-      internalID: -4827386606123698119
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_193
-      rect:
-        serializedVersion: 2
-        x: 883
-        y: 184
-        width: 64
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 756ee0909d4d6da80800000000000000
-      internalID: -8442326422834452905
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_194
-      rect:
-        serializedVersion: 2
-        x: 11
-        y: 184
-        width: 39
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eea37108285bdd9f0800000000000000
-      internalID: -441997616313058578
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_195
-      rect:
-        serializedVersion: 2
-        x: 90
-        y: 184
-        width: 39
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 946a20ae6909c2250800000000000000
-      internalID: 5921266587930895945
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_196
-      rect:
-        serializedVersion: 2
-        x: 171
-        y: 184
-        width: 38
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3fe1eb3ef0d2537f0800000000000000
-      internalID: -633550626307039501
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_197
-      rect:
-        serializedVersion: 2
-        x: 251
-        y: 184
-        width: 38
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d6650736225214360800000000000000
-      internalID: 7152038512868480621
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_198
-      rect:
-        serializedVersion: 2
-        x: 351
-        y: 184
-        width: 38
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c87b0e702dab9f280800000000000000
-      internalID: -9008964168339900532
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_199
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 184
-        width: 37
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee1cc99b2b0dd0e60800000000000000
-      internalID: 7930223984906125806
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_200
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 184
-        width: 36
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7dba3645c57a01790800000000000000
-      internalID: -7561359759360414761
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_201
-      rect:
-        serializedVersion: 2
-        x: 591
-        y: 184
-        width: 36
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 010ee72dfe03a5630800000000000000
-      internalID: 3916496632538914832
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_202
-      rect:
-        serializedVersion: 2
-        x: 733
-        y: 162
-        width: 63
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cccc73d70dc207c10800000000000000
-      internalID: 2049187104419204300
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_203
-      rect:
-        serializedVersion: 2
-        x: 31
-        y: 104
-        width: 18
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4b4c41dbe5e2da1e0800000000000000
-      internalID: -2185039259770764108
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_204
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 104
-        width: 18
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3667c31f6f751a9c0800000000000000
-      internalID: -3917753482714778013
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_205
-      rect:
-        serializedVersion: 2
-        x: 191
-        y: 104
-        width: 18
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 770b627192d870b70800000000000000
-      internalID: 8865209599123697783
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_206
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 99
-        width: 22
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 49c16c298fc314f50800000000000000
-      internalID: 6863834345401359508
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_207
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 99
-        width: 24
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4926fa7e78d59ab10800000000000000
-      internalID: 1993227148377154196
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_208
-      rect:
-        serializedVersion: 2
-        x: 427
-        y: 97
-        width: 27
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1ef07f3faf3c2ca30800000000000000
-      internalID: 4234162082283982817
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_209
-      rect:
-        serializedVersion: 2
-        x: 506
-        y: 96
-        width: 28
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5b965d50a69feb0a0800000000000000
-      internalID: -6863774548306335307
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_210
-      rect:
-        serializedVersion: 2
-        x: 588
-        y: 94
-        width: 23
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3764f64921761c290800000000000000
-      internalID: -7871897344169523597
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_211
-      rect:
-        serializedVersion: 2
-        x: 669
-        y: 101
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc63df59bf9a41410800000000000000
-      internalID: 1446968278311057099
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_212
-      rect:
-        serializedVersion: 2
-        x: 749
-        y: 101
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 676a4381ec2c7cc80800000000000000
-      internalID: -8302453197609064842
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_213
-      rect:
-        serializedVersion: 2
-        x: 829
-        y: 101
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b07561093444c4a30800000000000000
-      internalID: 4200807609400710923
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_214
-      rect:
-        serializedVersion: 2
-        x: 909
-        y: 101
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae4ac49a26b3f01c0800000000000000
-      internalID: -4535341004805593878
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_215
-      rect:
-        serializedVersion: 2
-        x: 29
-        y: 21
-        width: 22
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6fdfab6c9403302b0800000000000000
-      internalID: -5619594816603357706
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_216
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 21
-        width: 22
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6db796b09fbfc310800000000000000
-      internalID: 1427570235159330156
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_217
-      rect:
-        serializedVersion: 2
-        x: 190
-        y: 24
-        width: 21
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca7a3f0ce1e6f7280800000000000000
-      internalID: -9043388448371398740
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_218
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 24
-        width: 21
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a9dd4393a8ae732e0800000000000000
-      internalID: -2145988818032599654
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_219
-      rect:
-        serializedVersion: 2
-        x: 350
-        y: 24
-        width: 21
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8e732e87d9d09620800000000000000
-      internalID: 2778960489913482892
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Warrior_spritesheet_allanim_220
-      rect:
-        serializedVersion: 2
-        x: 430
-        y: 24
-        width: 21
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fbd14e87116ebb830800000000000000
-      internalID: 4088114049485905343
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 54c7c680ccbdfde43a9b0e765c6c7187
     internalID: 0
     vertices: []
     indices: 
@@ -5745,59 +4711,12 @@ TextureImporter:
       Warrior_spritesheet_allanim_171: 3060259831600865750
       Warrior_spritesheet_allanim_172: 8828130480803312900
       Warrior_spritesheet_allanim_173: 4133797333364605584
-      Warrior_spritesheet_allanim_174: 4160035307008131272
-      Warrior_spritesheet_allanim_175: 6787969971715649747
-      Warrior_spritesheet_allanim_176: -2611884740076236484
-      Warrior_spritesheet_allanim_177: 1421075805505944160
-      Warrior_spritesheet_allanim_178: -6633685410144759862
-      Warrior_spritesheet_allanim_179: 2012561672829335755
       Warrior_spritesheet_allanim_18: 3582724045135132685
-      Warrior_spritesheet_allanim_180: -245740303903025368
-      Warrior_spritesheet_allanim_181: 11754339913834975
-      Warrior_spritesheet_allanim_182: 4447035239153998540
-      Warrior_spritesheet_allanim_183: 2831589721935357205
-      Warrior_spritesheet_allanim_184: -3162977761953852099
-      Warrior_spritesheet_allanim_185: 4640460813042452216
-      Warrior_spritesheet_allanim_186: -7813767230339341592
-      Warrior_spritesheet_allanim_187: -857405135859259262
-      Warrior_spritesheet_allanim_188: 4009294461290345094
-      Warrior_spritesheet_allanim_189: -1676309059222818146
       Warrior_spritesheet_allanim_19: 1866063239375346898
-      Warrior_spritesheet_allanim_190: 6617473688178823299
-      Warrior_spritesheet_allanim_191: -7032244849983135637
-      Warrior_spritesheet_allanim_192: -4827386606123698119
-      Warrior_spritesheet_allanim_193: -8442326422834452905
-      Warrior_spritesheet_allanim_194: -441997616313058578
-      Warrior_spritesheet_allanim_195: 5921266587930895945
-      Warrior_spritesheet_allanim_196: -633550626307039501
-      Warrior_spritesheet_allanim_197: 7152038512868480621
-      Warrior_spritesheet_allanim_198: -9008964168339900532
-      Warrior_spritesheet_allanim_199: 7930223984906125806
       Warrior_spritesheet_allanim_2: -7434634926600912043
       Warrior_spritesheet_allanim_20: 4884643110368194099
-      Warrior_spritesheet_allanim_200: -7561359759360414761
-      Warrior_spritesheet_allanim_201: 3916496632538914832
-      Warrior_spritesheet_allanim_202: 2049187104419204300
-      Warrior_spritesheet_allanim_203: -2185039259770764108
-      Warrior_spritesheet_allanim_204: -3917753482714778013
-      Warrior_spritesheet_allanim_205: 8865209599123697783
-      Warrior_spritesheet_allanim_206: 6863834345401359508
-      Warrior_spritesheet_allanim_207: 1993227148377154196
-      Warrior_spritesheet_allanim_208: 4234162082283982817
-      Warrior_spritesheet_allanim_209: -6863774548306335307
       Warrior_spritesheet_allanim_21: -8019779002485386210
-      Warrior_spritesheet_allanim_210: -7871897344169523597
-      Warrior_spritesheet_allanim_211: 1446968278311057099
-      Warrior_spritesheet_allanim_212: -8302453197609064842
-      Warrior_spritesheet_allanim_213: 4200807609400710923
-      Warrior_spritesheet_allanim_214: -4535341004805593878
-      Warrior_spritesheet_allanim_215: -5619594816603357706
-      Warrior_spritesheet_allanim_216: 1427570235159330156
-      Warrior_spritesheet_allanim_217: -9043388448371398740
-      Warrior_spritesheet_allanim_218: -2145988818032599654
-      Warrior_spritesheet_allanim_219: 2778960489913482892
       Warrior_spritesheet_allanim_22: -7888413789324403500
-      Warrior_spritesheet_allanim_220: 4088114049485905343
       Warrior_spritesheet_allanim_23: 7478905281494370310
       Warrior_spritesheet_allanim_24: 6679105188836397289
       Warrior_spritesheet_allanim_25: -7486324672027328805
